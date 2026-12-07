@@ -1,0 +1,4 @@
+NOTE|hello
+NOTE|hello
+TASK|This line is not a note.
+NOTE|Remember to submit the report.
